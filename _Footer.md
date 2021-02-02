@@ -1,3 +1,3 @@
 page 1
 
-[BlahBlah](BlahBlah)
+[BlahBlah](Blah Blah)
